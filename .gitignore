@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.DS_Store
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Artifacts (trained models, thresholds, scalers)
+artifacts/
+*.keras
+*.h5
+*.json
+
+# Data (optional, keep sample small CSVs in repo if needed)
+data/*.csv
+!data/sample.csv   # keep one example dataset for demo
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter notebooks checkpoints (if you add notebooks later)
+.ipynb_checkpoints/
